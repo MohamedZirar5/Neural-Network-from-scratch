@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints
+
+# Numpy/project outputs
+*.npy
+loss_history.npy
+parameters.npy
+
+# Virtual env
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Data / large files 
+data/
+
+# Logs
+*.log
